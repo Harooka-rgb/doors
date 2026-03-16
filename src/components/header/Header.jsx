@@ -14,7 +14,7 @@ const Header = () => {
           <div className="logo-icon">
             {[1, 2, 3].map((i) => <span key={i} className="bar"></span>)}
           </div>
-          <h1 className="logo-text">двери.<span className="highlight">кр</span></h1>
+          <h1 className="logo-text">Doors.<span className="highlight">Kg</span></h1>
           <p className="slogan">Межкомнатные, входные<br/>двери и фурнитура к ним</p>
         </div>
 
