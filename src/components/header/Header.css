@@ -1,0 +1,157 @@
+.main-header {
+  font-family: Arial, sans-serif;
+  padding: 10px 20px;
+  background: #fff;
+}
+
+/* Секция Лого и Инпутов */
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 15px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  display: flex;
+  gap: 3px;
+}
+
+.bar {
+  width: 6px;
+  height: 25px;
+  background: #f26522;
+  border-radius: 2px;
+}
+
+.logo-text {
+  font-size: 28px;
+  font-weight: 800;
+  margin: 0;
+  color: #333;
+  text-transform: lowercase;
+}
+
+.highlight {
+  color: #f26522;
+}
+
+.slogan {
+  font-size: 11px;
+  color: #888;
+  margin: 0 0 0 15px;
+  line-height: 1.2;
+}
+
+/* Секция с редактируемыми данными */
+.info-section {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon {
+  color: #888;
+}
+
+.phone-circle {
+  background: #3c3e48;
+  padding: 8px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.phone-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-size: 10px;
+  color: #888;
+}
+
+.editable-input {
+  border: 1px dashed transparent;
+  background: transparent;
+  font-size: 14px;
+  color: #333;
+  padding: 2px 5px;
+  width: 180px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.editable-input:hover, .editable-input:focus {
+  border-color: #f26522;
+  background: #fff9f6;
+}
+
+.phone-number {
+  font-weight: bold;
+  font-size: 18px;
+  width: 200px;
+}
+
+/* Навигация */
+.header-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f5f5f5;
+  padding: 0 20px;
+  border-radius: 4px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 25px;
+}
+
+.nav-links li {
+  padding: 15px 0;
+  font-size: 13px;
+  color: #444;
+  cursor: pointer;
+}
+
+.nav-links li:hover {
+  color: #f26522;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  font-size: 13px;
+  width: 150px;
+}
+
+.search-icon {
+  color: #ccc;
+}
